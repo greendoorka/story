@@ -1,0 +1,14 @@
+[16:25:03.640] [INFO] Initializing Storybook
+[16:25:04.113] [DEBUG] Getting package.json info for C:\Users\alina\Desktop\story\package.json...
+[16:25:04.114] [INFO] Package manager: npm
+[16:25:04.125] [ERROR] Error: ENOENT: no such file or directory, open '.\package.json'
+    at readFileSync (node:fs:441:20)
+    at _JsPackageManager.getPackageJson (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-NDKHALHD.js:6824:23)
+    at get packageJson (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-NDKHALHD.js:7340:34)
+    at PreflightCheckCommand.checkPackageNameConflict (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:1747:39)
+    at PreflightCheckCommand.execute (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:1734:226)
+    at executePreflightCheck (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:1769:75)
+    at doInitiate (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:5016:99)
+    at file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:5135:26
+    at withTelemetry (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/storybook/dist/_node-chunks/chunk-6V4OHCDQ.js:3960:18)
+    at async initiate (file:///C:/Users/alina/AppData/Local/npm-cache/_npx/0f02c1f637d15309/node_modules/create-storybook/dist/_node-chunks/chunk-FSFKXI2O.js:5126:24)
